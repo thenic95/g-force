@@ -1,0 +1,150 @@
+{
+  "type": "Node CPU timings in milliseconds. One warmup plus five rounds per slider run. The two build series were collected separately.",
+  "priorBytes": 2782925,
+  "buildBytes": 2790774,
+  "priorEdits": [
+    {
+      "samples": 150,
+      "p50": 2.19,
+      "p95": 4.8,
+      "p99": 7.85,
+      "max": 8.58
+    },
+    {
+      "samples": 150,
+      "p50": 2.19,
+      "p95": 4.6,
+      "p99": 6.33,
+      "max": 8.79
+    },
+    {
+      "samples": 150,
+      "p50": 2.22,
+      "p95": 4.57,
+      "p99": 6.26,
+      "max": 7.36
+    }
+  ],
+  "rounds": [
+    {
+      "editMs": {
+        "samples": 150,
+        "p50": 2.17,
+        "p95": 5.16,
+        "p99": 6.5,
+        "max": 10.83
+      },
+      "initialBytes": 266367,
+      "height": {
+        "directMs": {
+          "samples": 120,
+          "p50": 1.74,
+          "p95": 4.36,
+          "p99": 5.06,
+          "max": 5.08
+        },
+        "preparedMs": {
+          "samples": 120,
+          "p50": 1.43,
+          "p95": 3.55,
+          "p99": 3.8,
+          "max": 4.1
+        },
+        "oneIdleTaskMs": {
+          "samples": 120,
+          "p50": 0.84,
+          "p95": 3.27,
+          "p99": 4.12,
+          "max": 4.22
+        },
+        "allIdleTasksMs": [
+          27.07,
+          29.38,
+          22.55,
+          26.32,
+          22.28
+        ]
+      }
+    },
+    {
+      "editMs": {
+        "samples": 150,
+        "p50": 2.14,
+        "p95": 5.13,
+        "p99": 6.42,
+        "max": 9.96
+      },
+      "initialBytes": 266367,
+      "height": {
+        "directMs": {
+          "samples": 120,
+          "p50": 1.75,
+          "p95": 4.21,
+          "p99": 6.29,
+          "max": 7.36
+        },
+        "preparedMs": {
+          "samples": 120,
+          "p50": 1.45,
+          "p95": 3.56,
+          "p99": 4.34,
+          "max": 4.54
+        },
+        "oneIdleTaskMs": {
+          "samples": 120,
+          "p50": 0.84,
+          "p95": 3.02,
+          "p99": 4.1,
+          "max": 4.2
+        },
+        "allIdleTasksMs": [
+          26.9,
+          23.44,
+          25.69,
+          23.95,
+          24.7
+        ]
+      }
+    },
+    {
+      "editMs": {
+        "samples": 150,
+        "p50": 2.18,
+        "p95": 4.62,
+        "p99": 6.34,
+        "max": 7.09
+      },
+      "initialBytes": 266367,
+      "height": {
+        "directMs": {
+          "samples": 120,
+          "p50": 1.75,
+          "p95": 3.88,
+          "p99": 6.37,
+          "max": 6.5
+        },
+        "preparedMs": {
+          "samples": 120,
+          "p50": 1.43,
+          "p95": 3.76,
+          "p99": 4.17,
+          "max": 4.88
+        },
+        "oneIdleTaskMs": {
+          "samples": 120,
+          "p50": 0.85,
+          "p95": 3.11,
+          "p99": 4,
+          "max": 4.52
+        },
+        "allIdleTasksMs": [
+          29.05,
+          25.23,
+          26.49,
+          25.09,
+          26.49
+        ]
+      }
+    }
+  ]
+}

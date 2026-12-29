@@ -1,0 +1,218 @@
+{
+  "platform": "Apple M1",
+  "node": "v26.15.1",
+  "standaloneBytes": 2771137,
+  "gzipBytes": 1661624,
+  "transferFloor50MbpsMs": 443.38,
+  "levels": [
+    {
+      "id": "link",
+      "setupMs": 59.23,
+      "editMs": {
+        "samples": 30,
+        "p50": 3.9,
+        "p95": 7.36,
+        "p99": 8.15,
+        "max": 8.15
+      },
+      "computeMs": {
+        "samples": 30,
+        "p50": 2.23,
+        "p95": 5.86,
+        "p99": 6.43,
+        "max": 6.43
+      },
+      "meshMs": {
+        "samples": 30,
+        "p50": 1.45,
+        "p95": 3.33,
+        "p99": 3.97,
+        "max": 3.97
+      },
+      "worldSetupMs": 216.22,
+      "rideTrackMs": 15.76,
+      "score": 5481,
+      "minimumClearance": 5.04,
+      "pathError": 0.000012202523296629071,
+      "maxFrameTurnDegrees": 4.43,
+      "maxBoardingTurnDegrees": 0.89,
+      "seatSamples": 1600,
+      "boardingAndRideSeconds": 17.18,
+      "preparedSceneMs": 45.48,
+      "preparedRideTrackMs": 11.26,
+      "reusedTrackMs": 0,
+      "hotRideRebuildMs": 8.9
+    },
+    {
+      "id": "rise",
+      "setupMs": 53.51,
+      "editMs": {
+        "samples": 30,
+        "p50": 3.64,
+        "p95": 5.67,
+        "p99": 9.07,
+        "max": 9.07
+      },
+      "computeMs": {
+        "samples": 30,
+        "p50": 2.11,
+        "p95": 4.17,
+        "p99": 5.05,
+        "max": 5.05
+      },
+      "meshMs": {
+        "samples": 30,
+        "p50": 1.51,
+        "p95": 3.17,
+        "p99": 4.02,
+        "max": 4.02
+      },
+      "worldSetupMs": 180.66,
+      "rideTrackMs": 9.97,
+      "score": 5816,
+      "minimumClearance": 4.05,
+      "pathError": 0.000012160941397833658,
+      "maxFrameTurnDegrees": 4.43,
+      "maxBoardingTurnDegrees": 0.89,
+      "seatSamples": 1632,
+      "boardingAndRideSeconds": 17.45,
+      "preparedSceneMs": 43.78,
+      "preparedRideTrackMs": 10.45,
+      "reusedTrackMs": 0,
+      "hotRideRebuildMs": 9.17
+    },
+    {
+      "id": "pass",
+      "setupMs": 40.39,
+      "editMs": {
+        "samples": 30,
+        "p50": 2.99,
+        "p95": 5.15,
+        "p99": 5.39,
+        "max": 5.39
+      },
+      "computeMs": {
+        "samples": 30,
+        "p50": 1.8,
+        "p95": 3.67,
+        "p99": 4.12,
+        "max": 4.12
+      },
+      "meshMs": {
+        "samples": 30,
+        "p50": 1.22,
+        "p95": 2.81,
+        "p99": 3.07,
+        "max": 3.07
+      },
+      "worldSetupMs": 173.28,
+      "rideTrackMs": 10.28,
+      "score": 5273,
+      "minimumClearance": 4.77,
+      "pathError": 0.000011954314575744476,
+      "maxFrameTurnDegrees": 4.43,
+      "maxBoardingTurnDegrees": 0.89,
+      "seatSamples": 1804,
+      "boardingAndRideSeconds": 18.88,
+      "preparedSceneMs": 40.56,
+      "preparedRideTrackMs": 7.79,
+      "reusedTrackMs": 0,
+      "hotRideRebuildMs": 7.75
+    },
+    {
+      "id": "narrows",
+      "setupMs": 39.26,
+      "editMs": {
+        "samples": 30,
+        "p50": 3.02,
+        "p95": 4.97,
+        "p99": 5.05,
+        "max": 5.05
+      },
+      "computeMs": {
+        "samples": 30,
+        "p50": 1.73,
+        "p95": 3.25,
+        "p99": 3.7,
+        "max": 3.7
+      },
+      "meshMs": {
+        "samples": 30,
+        "p50": 1.3,
+        "p95": 2.94,
+        "p99": 3.31,
+        "max": 3.31
+      },
+      "worldSetupMs": 169.52,
+      "rideTrackMs": 22.91,
+      "score": 5248,
+      "minimumClearance": 5.3,
+      "pathError": 0.00001051967999829047,
+      "maxFrameTurnDegrees": 4.43,
+      "maxBoardingTurnDegrees": 0.89,
+      "seatSamples": 2212,
+      "boardingAndRideSeconds": 22.28,
+      "preparedSceneMs": 39.07,
+      "preparedRideTrackMs": 12.34,
+      "reusedTrackMs": 0,
+      "hotRideRebuildMs": 9.67
+    },
+    {
+      "id": "divide",
+      "setupMs": 28.32,
+      "editMs": {
+        "samples": 30,
+        "p50": 3.48,
+        "p95": 5.12,
+        "p99": 10.38,
+        "max": 10.38
+      },
+      "computeMs": {
+        "samples": 30,
+        "p50": 1.87,
+        "p95": 3.58,
+        "p99": 4.2,
+        "max": 4.2
+      },
+      "meshMs": {
+        "samples": 30,
+        "p50": 1.58,
+        "p95": 3.04,
+        "p99": 6.18,
+        "max": 6.18
+      },
+      "worldSetupMs": 174.16,
+      "rideTrackMs": 9.07,
+      "score": 5221,
+      "minimumClearance": 5.52,
+      "pathError": 0.00001260384548900002,
+      "maxFrameTurnDegrees": 4.43,
+      "maxBoardingTurnDegrees": 0.89,
+      "seatSamples": 3592,
+      "boardingAndRideSeconds": 33.78,
+      "preparedSceneMs": 37.76,
+      "preparedRideTrackMs": 9.16,
+      "reusedTrackMs": 0,
+      "hotRideRebuildMs": 8.29
+    }
+  ],
+  "editMs": {
+    "samples": 150,
+    "p50": 3.45,
+    "p95": 5.67,
+    "p99": 9.07,
+    "max": 10.38
+  },
+  "computeMs": {
+    "samples": 150,
+    "p50": 1.94,
+    "p95": 4.1,
+    "p99": 5.86,
+    "max": 6.43
+  },
+  "totalRideSeconds": 109.57,
+  "pass": {
+    "size": true,
+    "rebuildP95": true
+  }
+}

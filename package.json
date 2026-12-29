@@ -1,0 +1,23 @@
+{
+  "name": "g-force-alpine-valley",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "bench:browser": "node benchmarks/browser.mjs",
+    "bench:play": "node benchmarks/play.mjs",
+    "bench:cohort": "node benchmarks/cohort.mjs",
+    "bench": "node benchmarks/perf.mjs",
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.js",
+    "start": "node dist/server.mjs",
+    "bench:report": "node benchmarks/report.mjs",
+    "bench:switch": "node benchmarks/switch.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

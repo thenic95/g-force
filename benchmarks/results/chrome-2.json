@@ -1,0 +1,229 @@
+{
+  "standaloneBytes": 2779641,
+  "networkMbps": 50,
+  "coldMs": 289.6,
+  "coldVerified": true,
+  "readyMs": 147.7,
+  "buffers": [
+    "2400 × 1476"
+  ],
+  "allFiveMs": 116994.3,
+  "errors": 0,
+  "interruptions": 0,
+  "rebuild": {
+    "samples": 18,
+    "p50": 10.1,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+  },
+  "response": {
+    "samples": 25,
+    "p50": 39.6,
+    "p95": 43.5,
+    "p99": 54.4,
+    "max": 54.4
+  },
+  "boarding": {
+    "samples": 1121,
+    "p50": 16.7,
+    "p95": 22.9,
+    "p99": 28.7,
+    "max": 91.5,
+    "fps": 57.65,
+    "over50ms": 5
+  },
+  "ride": {
+    "samples": 5415,
+    "p50": 16.7,
+    "p95": 17.6,
+    "p99": 17.8,
+    "max": 18.2,
+    "fps": 60,
+    "over50ms": 0
+  },
+  "levels": [
+    {
+      "id": "link",
+      "boarding": {
+        "samples": 227,
+        "p50": 16.7,
+        "p95": 20.6,
+        "p99": 24.4,
+        "max": 82.1,
+        "fps": 58.22,
+        "over50ms": 1
+      },
+      "ride": {
+        "samples": 799,
+        "p50": 16.7,
+        "p95": 17.7,
+        "p99": 17.8,
+        "max": 18.1,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "rise",
+      "boarding": {
+        "samples": 225,
+        "p50": 16.7,
+        "p95": 21.1,
+        "p99": 27.2,
+        "max": 79.2,
+        "fps": 57.95,
+        "over50ms": 1
+      },
+      "ride": {
+        "samples": 815,
+        "p50": 16.7,
+        "p95": 17.3,
+        "p99": 17.7,
+        "max": 18,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "pass",
+      "boarding": {
+        "samples": 224,
+        "p50": 16.7,
+        "p95": 22.4,
+        "p99": 26.1,
+        "max": 79.5,
+        "fps": 57.7,
+        "over50ms": 1
+      },
+      "ride": {
+        "samples": 901,
+        "p50": 16.7,
+        "p95": 17.4,
+        "p99": 17.8,
+        "max": 18.1,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "narrows",
+      "boarding": {
+        "samples": 222,
+        "p50": 16.7,
+        "p95": 24.7,
+        "p99": 30.8,
+        "max": 86.2,
+        "fps": 57.17,
+        "over50ms": 1
+      },
+      "ride": {
+        "samples": 1105,
+        "p50": 16.7,
+        "p95": 17.7,
+        "p99": 17.9,
+        "max": 18,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "divide",
+      "boarding": {
+        "samples": 223,
+        "p50": 16.7,
+        "p95": 23.7,
+        "p99": 29.4,
+        "max": 91.5,
+        "fps": 57.19,
+        "over50ms": 1
+      },
+      "ride": {
+        "samples": 1795,
+        "p50": 16.7,
+        "p95": 17.6,
+        "p99": 17.9,
+        "max": 18.2,
+        "fps": 60,
+        "over50ms": 0
+      }
+    }
+  ],
+  "idleFps": 60,
+  "coldTextureMs": 535.9,
+  "coldBodyBytes": 1650221,
+  "groups": {
+    "guidePoint": {
+      "samples": 12,
+      "p50": 41.2,
+      "p95": 42.2,
+      "p99": 42.2,
+      "max": 42.2
+    },
+    "keepDraw": {
+      "samples": 5,
+      "p50": 18.4,
+      "p95": 19.7,
+      "p99": 19.7,
+      "max": 19.7
+    },
+    "drawHeight": {
+      "samples": 1,
+      "p50": 54.4,
+      "p95": 54.4,
+      "p99": 54.4,
+      "max": 54.4
+    },
+    "hint": {
+      "samples": 3,
+      "p50": 17.8,
+      "p95": 17.9,
+      "p99": 17.9,
+      "max": 17.9
+    },
+    "nextCourse": {
+      "samples": 4,
+      "p50": 19.4,
+      "p95": 43.5,
+      "p99": 43.5,
+      "max": 43.5
+    }
+  },
+  "slow": [
+    {
+      "id": "link",
+      "phase": "boarding",
+      "progress": 0.12,
+      "ms": 82.1,
+      "at": 546.7
+    },
+    {
+      "id": "rise",
+      "phase": "boarding",
+      "progress": 0.12,
+      "ms": 79.2,
+      "at": 544.4
+    },
+    {
+      "id": "pass",
+      "phase": "boarding",
+      "progress": 0.12,
+      "ms": 79.5,
+      "at": 545.3
+    },
+    {
+      "id": "narrows",
+      "phase": "boarding",
+      "progress": 0.12,
+      "ms": 86.2,
+      "at": 553
+    },
+    {
+      "id": "divide",
+      "phase": "boarding",
+      "progress": 0.12,
+      "ms": 91.5,
+      "at": 557.6
+    }
+  ]
+}

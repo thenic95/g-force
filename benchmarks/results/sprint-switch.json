@@ -1,0 +1,91 @@
+{
+  "type": "Node CPU only, one warmup and five pairs per transition",
+  "direct": {
+    "samples": 20,
+    "p50": 22.63,
+    "p95": 32.27,
+    "p99": 42.22,
+    "max": 42.22
+  },
+  "staged": {
+    "samples": 20,
+    "p50": 4.72,
+    "p95": 7.68,
+    "p99": 7.82,
+    "max": 7.82
+  },
+  "levels": [
+    {
+      "id": "rise",
+      "preparationMs": 153.4,
+      "direct": {
+        "samples": 5,
+        "p50": 23.47,
+        "p95": 42.22,
+        "p99": 42.22,
+        "max": 42.22
+      },
+      "staged": {
+        "samples": 5,
+        "p50": 7.23,
+        "p95": 7.82,
+        "p99": 7.82,
+        "max": 7.82
+      }
+    },
+    {
+      "id": "pass",
+      "preparationMs": 149.08,
+      "direct": {
+        "samples": 5,
+        "p50": 22.41,
+        "p95": 32.27,
+        "p99": 32.27,
+        "max": 32.27
+      },
+      "staged": {
+        "samples": 5,
+        "p50": 4.72,
+        "p95": 7.68,
+        "p99": 7.68,
+        "max": 7.68
+      }
+    },
+    {
+      "id": "narrows",
+      "preparationMs": 146.69,
+      "direct": {
+        "samples": 5,
+        "p50": 20.67,
+        "p95": 29.17,
+        "p99": 29.17,
+        "max": 29.17
+      },
+      "staged": {
+        "samples": 5,
+        "p50": 3.5,
+        "p95": 4.06,
+        "p99": 4.06,
+        "max": 4.06
+      }
+    },
+    {
+      "id": "divide",
+      "preparationMs": 149.34,
+      "direct": {
+        "samples": 5,
+        "p50": 21.79,
+        "p95": 26.89,
+        "p99": 26.89,
+        "max": 26.89
+      },
+      "staged": {
+        "samples": 5,
+        "p50": 4.92,
+        "p95": 4.97,
+        "p99": 4.97,
+        "max": 4.97
+      }
+    }
+  ]
+}

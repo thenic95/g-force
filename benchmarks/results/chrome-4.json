@@ -1,0 +1,222 @@
+{
+  "standaloneBytes": 2781353,
+  "networkMbps": 50,
+  "coldMs": 288.5,
+  "coldVerified": true,
+  "readyMs": 140.4,
+  "buffers": [
+    "2400 × 1476"
+  ],
+  "allFiveMs": 117001.2,
+  "errors": 0,
+  "interruptions": 0,
+  "rebuild": {
+    "samples": 18,
+    "p50": 5.2,
+    "p95": 12.1,
+    "p99": 12.1,
+    "max": 12.1
+  },
+  "response": {
+    "samples": 25,
+    "p50": 18,
+    "p95": 28.9,
+    "p99": 43.4,
+    "max": 43.4
+  },
+  "boarding": {
+    "samples": 1153,
+    "p50": 16.7,
+    "p95": 20.5,
+    "p99": 25,
+    "max": 28.2,
+    "fps": 59.25,
+    "over50ms": 0
+  },
+  "ride": {
+    "samples": 5416,
+    "p50": 16.7,
+    "p95": 17.6,
+    "p99": 17.8,
+    "max": 18,
+    "fps": 60,
+    "over50ms": 0
+  },
+  "levels": [
+    {
+      "id": "link",
+      "boarding": {
+        "samples": 234,
+        "p50": 16.7,
+        "p95": 17.1,
+        "p99": 18.9,
+        "max": 23.3,
+        "fps": 60.03,
+        "over50ms": 0
+      },
+      "ride": {
+        "samples": 799,
+        "p50": 16.7,
+        "p95": 17,
+        "p99": 17.3,
+        "max": 17.8,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "rise",
+      "boarding": {
+        "samples": 231,
+        "p50": 16.7,
+        "p95": 20.1,
+        "p99": 23.6,
+        "max": 26.7,
+        "fps": 59.51,
+        "over50ms": 0
+      },
+      "ride": {
+        "samples": 815,
+        "p50": 16.7,
+        "p95": 17.1,
+        "p99": 17.8,
+        "max": 18,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "pass",
+      "boarding": {
+        "samples": 229,
+        "p50": 16.7,
+        "p95": 20.4,
+        "p99": 25.2,
+        "max": 27.3,
+        "fps": 58.98,
+        "over50ms": 0
+      },
+      "ride": {
+        "samples": 901,
+        "p50": 16.7,
+        "p95": 17.7,
+        "p99": 17.9,
+        "max": 18,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "narrows",
+      "boarding": {
+        "samples": 231,
+        "p50": 16.7,
+        "p95": 21.9,
+        "p99": 25.4,
+        "max": 27.8,
+        "fps": 59.24,
+        "over50ms": 0
+      },
+      "ride": {
+        "samples": 1106,
+        "p50": 16.7,
+        "p95": 17.6,
+        "p99": 17.8,
+        "max": 18,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "divide",
+      "boarding": {
+        "samples": 228,
+        "p50": 16.7,
+        "p95": 22.6,
+        "p99": 26.3,
+        "max": 28.2,
+        "fps": 58.49,
+        "over50ms": 0
+      },
+      "ride": {
+        "samples": 1795,
+        "p50": 16.7,
+        "p95": 17.6,
+        "p99": 17.8,
+        "max": 18,
+        "fps": 60,
+        "over50ms": 0
+      }
+    }
+  ],
+  "idleFps": 60,
+  "coldTextureMs": 581.3,
+  "coldBodyBytes": 1650908,
+  "groups": {
+    "guidePoint": {
+      "samples": 12,
+      "p50": 18,
+      "p95": 19.3,
+      "p99": 19.3,
+      "max": 19.3
+    },
+    "keepDraw": {
+      "samples": 5,
+      "p50": 18.1,
+      "p95": 18.8,
+      "p99": 18.8,
+      "max": 18.8
+    },
+    "drawHeight": {
+      "samples": 1,
+      "p50": 17.4,
+      "p95": 17.4,
+      "p99": 17.4,
+      "max": 17.4
+    },
+    "hint": {
+      "samples": 3,
+      "p50": 17.7,
+      "p95": 17.8,
+      "p99": 17.8,
+      "max": 17.8
+    },
+    "nextCourse": {
+      "samples": 4,
+      "p50": 20.1,
+      "p95": 43.4,
+      "p99": 43.4,
+      "max": 43.4
+    }
+  },
+  "editor": {
+    "samples": 411,
+    "p50": 16.7,
+    "p95": 18,
+    "p99": 45.8,
+    "max": 175.6,
+    "fps": 58.81,
+    "over50ms": 2
+  },
+  "worstBuild": {
+    "id": "link",
+    "control": "guidePoint",
+    "ms": 12.1,
+    "simulationMs": 0.2,
+    "geometryMs": 11.9
+  },
+  "worstAction": {
+    "control": "nextCourse",
+    "beforeFrameMs": 19.2,
+    "frameWorkMs": 24.2
+  },
+  "previewHits": 12,
+  "prepared": 5,
+  "warmupDrawMs": {
+    "samples": 10,
+    "p50": 29.4,
+    "p95": 175.4,
+    "p99": 175.4,
+    "max": 175.4
+  }
+}

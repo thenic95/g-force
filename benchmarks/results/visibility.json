@@ -1,0 +1,23 @@
+[
+  {
+    "view": "Miniature",
+    "before": 343831,
+    "after": 343831,
+    "samePNG": true,
+    "pngDigest": "20f46db1ee1eb6dae84f226cf02355e62e9f65bf550897d639f9c366dbeb6a64"
+  },
+  {
+    "view": "Scale change · 22%",
+    "before": 2309360,
+    "after": 2219712,
+    "samePNG": true,
+    "pngDigest": "dbd46bba6d68556faa7a6a7f2889492fda18ba1284e2ac4cf3f3a2189fa692cf"
+  },
+  {
+    "view": "Drop · 21 m",
+    "before": 1334396,
+    "after": 1188304,
+    "samePNG": true,
+    "pngDigest": "35b9dd9430f2f8a1dd9c6461c58efbee49351e3b1ef93dd83e06ed1720434c68"
+  }
+]

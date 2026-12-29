@@ -1,0 +1,201 @@
+{
+  "standaloneBytes": 2780573,
+  "networkMbps": 50,
+  "coldMs": 691.5,
+  "coldVerified": true,
+  "readyMs": 150.7,
+  "buffers": [
+    "2400 × 1476"
+  ],
+  "allFiveMs": 116986.6,
+  "errors": 0,
+  "interruptions": 0,
+  "rebuild": {
+    "samples": 18,
+    "p50": 5.8,
+    "p95": 14.6,
+    "p99": 14.6,
+    "max": 14.6
+  },
+  "response": {
+    "samples": 25,
+    "p50": 35.3,
+    "p95": 37.2,
+    "p99": 45.1,
+    "max": 45.1
+  },
+  "boarding": {
+    "samples": 1157,
+    "p50": 16.7,
+    "p95": 19.2,
+    "p99": 24.7,
+    "max": 29.1,
+    "fps": 59.45,
+    "over50ms": 0
+  },
+  "ride": {
+    "samples": 5415,
+    "p50": 16.7,
+    "p95": 17.6,
+    "p99": 17.8,
+    "max": 18.1,
+    "fps": 60,
+    "over50ms": 0
+  },
+  "levels": [
+    {
+      "id": "link",
+      "boarding": {
+        "samples": 232,
+        "p50": 16.7,
+        "p95": 17.1,
+        "p99": 20.5,
+        "max": 25.7,
+        "fps": 59.76,
+        "over50ms": 0
+      },
+      "ride": {
+        "samples": 799,
+        "p50": 16.7,
+        "p95": 17,
+        "p99": 17.7,
+        "max": 17.8,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "rise",
+      "boarding": {
+        "samples": 233,
+        "p50": 16.7,
+        "p95": 17.7,
+        "p99": 23.1,
+        "max": 26.2,
+        "fps": 59.76,
+        "over50ms": 0
+      },
+      "ride": {
+        "samples": 815,
+        "p50": 16.7,
+        "p95": 17.3,
+        "p99": 17.8,
+        "max": 18,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "pass",
+      "boarding": {
+        "samples": 233,
+        "p50": 16.7,
+        "p95": 19.2,
+        "p99": 22.1,
+        "max": 26.4,
+        "fps": 59.76,
+        "over50ms": 0
+      },
+      "ride": {
+        "samples": 901,
+        "p50": 16.7,
+        "p95": 17.6,
+        "p99": 17.8,
+        "max": 18,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "narrows",
+      "boarding": {
+        "samples": 230,
+        "p50": 16.7,
+        "p95": 19.7,
+        "p99": 27.7,
+        "max": 29.1,
+        "fps": 59.26,
+        "over50ms": 0
+      },
+      "ride": {
+        "samples": 1105,
+        "p50": 16.7,
+        "p95": 17.7,
+        "p99": 17.9,
+        "max": 18.1,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "divide",
+      "boarding": {
+        "samples": 229,
+        "p50": 16.7,
+        "p95": 21.8,
+        "p99": 25.9,
+        "max": 28.4,
+        "fps": 58.73,
+        "over50ms": 0
+      },
+      "ride": {
+        "samples": 1795,
+        "p50": 16.7,
+        "p95": 17.6,
+        "p99": 17.9,
+        "max": 18.1,
+        "fps": 60,
+        "over50ms": 0
+      }
+    }
+  ],
+  "idleFps": 60,
+  "coldTextureMs": 939.7,
+  "coldBodyBytes": 1650577,
+  "groups": {
+    "guidePoint": {
+      "samples": 12,
+      "p50": 35.8,
+      "p95": 37.2,
+      "p99": 37.2,
+      "max": 37.2
+    },
+    "keepDraw": {
+      "samples": 5,
+      "p50": 18.4,
+      "p95": 18.6,
+      "p99": 18.6,
+      "max": 18.6
+    },
+    "drawHeight": {
+      "samples": 1,
+      "p50": 35.4,
+      "p95": 35.4,
+      "p99": 35.4,
+      "max": 35.4
+    },
+    "hint": {
+      "samples": 3,
+      "p50": 17.7,
+      "p95": 17.7,
+      "p99": 17.7,
+      "max": 17.7
+    },
+    "nextCourse": {
+      "samples": 4,
+      "p50": 20,
+      "p95": 45.1,
+      "p99": 45.1,
+      "max": 45.1
+    }
+  },
+  "previewHits": 12,
+  "prepared": 5,
+  "warmupDrawMs": {
+    "samples": 10,
+    "p50": 28.5,
+    "p95": 183.8,
+    "p99": 183.8,
+    "max": 183.8
+  }
+}

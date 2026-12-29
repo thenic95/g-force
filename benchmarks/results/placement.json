@@ -1,0 +1,105 @@
+{
+  "type": "Node, 20 measured pairs per suggested point following four warmups",
+  "direct": {
+    "samples": 240,
+    "p50": 0.56,
+    "p95": 0.85,
+    "p99": 2.11,
+    "max": 3.13
+  },
+  "staged": {
+    "samples": 240,
+    "p50": 0.17,
+    "p95": 0.28,
+    "p99": 1.64,
+    "max": 1.89
+  },
+  "idle": {
+    "samples": 240,
+    "p50": 0.4,
+    "p95": 0.55,
+    "p99": 1.83,
+    "max": 2.02
+  },
+  "combined": {
+    "samples": 240,
+    "p50": 0.57,
+    "p95": 0.83,
+    "p99": 2.2,
+    "max": 2.47
+  },
+  "levels": [
+    {
+      "id": "link",
+      "edits": 1,
+      "direct": {
+        "samples": 20,
+        "p50": 0.65,
+        "p95": 1.31,
+        "p99": 1.32,
+        "max": 1.32
+      },
+      "staged": {
+        "samples": 20,
+        "p50": 0.2,
+        "p95": 0.37,
+        "p99": 0.94,
+        "max": 0.94
+      }
+    },
+    {
+      "id": "pass",
+      "edits": 1,
+      "direct": {
+        "samples": 20,
+        "p50": 0.58,
+        "p95": 0.76,
+        "p99": 0.8,
+        "max": 0.8
+      },
+      "staged": {
+        "samples": 20,
+        "p50": 0.17,
+        "p95": 0.23,
+        "p99": 0.26,
+        "max": 0.26
+      }
+    },
+    {
+      "id": "narrows",
+      "edits": 3,
+      "direct": {
+        "samples": 60,
+        "p50": 0.56,
+        "p95": 0.75,
+        "p99": 2,
+        "max": 2
+      },
+      "staged": {
+        "samples": 60,
+        "p50": 0.17,
+        "p95": 0.27,
+        "p99": 1.89,
+        "max": 1.89
+      }
+    },
+    {
+      "id": "divide",
+      "edits": 7,
+      "direct": {
+        "samples": 140,
+        "p50": 0.53,
+        "p95": 0.71,
+        "p99": 2.14,
+        "max": 3.13
+      },
+      "staged": {
+        "samples": 140,
+        "p50": 0.16,
+        "p95": 0.26,
+        "p99": 0.33,
+        "max": 1.64
+      }
+    }
+  ]
+}

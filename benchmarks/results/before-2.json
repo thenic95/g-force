@@ -1,0 +1,198 @@
+{
+  "platform": "Apple M1",
+  "node": "v26.15.1",
+  "standaloneBytes": 3903291,
+  "gzipBytes": 2527206,
+  "transferFloor50MbpsMs": 624.53,
+  "levels": [
+    {
+      "id": "link",
+      "setupMs": 133.86,
+      "editMs": {
+        "samples": 30,
+        "p50": 5.98,
+        "p95": 7.57,
+        "p99": 8.8,
+        "max": 8.8
+      },
+      "computeMs": {
+        "samples": 30,
+        "p50": 2.31,
+        "p95": 4.23,
+        "p99": 5.52,
+        "max": 5.52
+      },
+      "meshMs": {
+        "samples": 30,
+        "p50": 3.17,
+        "p95": 4.35,
+        "p99": 5.13,
+        "max": 5.13
+      },
+      "worldSetupMs": 410.32,
+      "rideTrackMs": 21.24,
+      "score": 5481,
+      "minimumClearance": 5.04,
+      "pathError": 0.000012202523296629071,
+      "maxFrameTurnDegrees": 4.43,
+      "maxBoardingTurnDegrees": 0.89,
+      "seatSamples": 1600,
+      "boardingAndRideSeconds": 17.18
+    },
+    {
+      "id": "rise",
+      "setupMs": 97.72,
+      "editMs": {
+        "samples": 30,
+        "p50": 5.36,
+        "p95": 6.91,
+        "p99": 6.98,
+        "max": 6.98
+      },
+      "computeMs": {
+        "samples": 30,
+        "p50": 2.1,
+        "p95": 3.32,
+        "p99": 3.61,
+        "max": 3.61
+      },
+      "meshMs": {
+        "samples": 30,
+        "p50": 3.06,
+        "p95": 4.56,
+        "p99": 4.71,
+        "max": 4.71
+      },
+      "worldSetupMs": 368.71,
+      "rideTrackMs": 16.47,
+      "score": 5816,
+      "minimumClearance": 4.05,
+      "pathError": 0.000012160941397833658,
+      "maxFrameTurnDegrees": 4.43,
+      "maxBoardingTurnDegrees": 0.89,
+      "seatSamples": 1632,
+      "boardingAndRideSeconds": 17.45
+    },
+    {
+      "id": "pass",
+      "setupMs": 105.61,
+      "editMs": {
+        "samples": 30,
+        "p50": 4.79,
+        "p95": 6.35,
+        "p99": 7.7,
+        "max": 7.7
+      },
+      "computeMs": {
+        "samples": 30,
+        "p50": 1.84,
+        "p95": 2.18,
+        "p99": 2.2,
+        "max": 2.2
+      },
+      "meshMs": {
+        "samples": 30,
+        "p50": 2.92,
+        "p95": 4.48,
+        "p99": 5.52,
+        "max": 5.52
+      },
+      "worldSetupMs": 359.82,
+      "rideTrackMs": 14.06,
+      "score": 5273,
+      "minimumClearance": 4.77,
+      "pathError": 0.000011954314575744476,
+      "maxFrameTurnDegrees": 4.43,
+      "maxBoardingTurnDegrees": 0.89,
+      "seatSamples": 1804,
+      "boardingAndRideSeconds": 18.88
+    },
+    {
+      "id": "narrows",
+      "setupMs": 203.29,
+      "editMs": {
+        "samples": 30,
+        "p50": 5.22,
+        "p95": 13.5,
+        "p99": 13.52,
+        "max": 13.52
+      },
+      "computeMs": {
+        "samples": 30,
+        "p50": 1.93,
+        "p95": 3.29,
+        "p99": 3.97,
+        "max": 3.97
+      },
+      "meshMs": {
+        "samples": 30,
+        "p50": 3.15,
+        "p95": 9.53,
+        "p99": 11.42,
+        "max": 11.42
+      },
+      "worldSetupMs": 364.32,
+      "rideTrackMs": 13.02,
+      "score": 5248,
+      "minimumClearance": 5.3,
+      "pathError": 0.00001051967999829047,
+      "maxFrameTurnDegrees": 4.43,
+      "maxBoardingTurnDegrees": 0.89,
+      "seatSamples": 2212,
+      "boardingAndRideSeconds": 22.28
+    },
+    {
+      "id": "divide",
+      "setupMs": 102.49,
+      "editMs": {
+        "samples": 30,
+        "p50": 5.19,
+        "p95": 6.65,
+        "p99": 6.7,
+        "max": 6.7
+      },
+      "computeMs": {
+        "samples": 30,
+        "p50": 1.95,
+        "p95": 3.4,
+        "p99": 3.4,
+        "max": 3.4
+      },
+      "meshMs": {
+        "samples": 30,
+        "p50": 3.18,
+        "p95": 4.39,
+        "p99": 4.61,
+        "max": 4.61
+      },
+      "worldSetupMs": 371.92,
+      "rideTrackMs": 29.55,
+      "score": 5221,
+      "minimumClearance": 5.52,
+      "pathError": 0.00001260384548900002,
+      "maxFrameTurnDegrees": 4.43,
+      "maxBoardingTurnDegrees": 0.89,
+      "seatSamples": 3592,
+      "boardingAndRideSeconds": 33.78
+    }
+  ],
+  "editMs": {
+    "samples": 150,
+    "p50": 5.28,
+    "p95": 7.17,
+    "p99": 13.5,
+    "max": 13.52
+  },
+  "computeMs": {
+    "samples": 150,
+    "p50": 2.04,
+    "p95": 3.4,
+    "p99": 4.23,
+    "max": 5.52
+  },
+  "totalRideSeconds": 109.57,
+  "pass": {
+    "size": false,
+    "rebuildP95": true
+  }
+}

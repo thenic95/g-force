@@ -1,0 +1,139 @@
+{
+  "label": "First desktop run",
+  "standaloneBytes": 2765872,
+  "networkMbps": 50,
+  "coldMs": 3188.8,
+  "coldVerified": false,
+  "readyMs": 221,
+  "buffers": [
+    "2400 × 1476"
+  ],
+  "allFiveMs": 118782.1,
+  "errors": 0,
+  "interruptions": 0,
+  "rebuild": {
+    "samples": 18,
+    "p50": 11.3,
+    "p95": 21.7,
+    "max": 21.7
+  },
+  "response": {
+    "samples": 25,
+    "p50": 42.8,
+    "p95": 346.6,
+    "max": 584.7
+  },
+  "boarding": {
+    "samples": 1138,
+    "p50": 16.7,
+    "p95": 17.9,
+    "max": 1001.2,
+    "fps": 55.58,
+    "over50ms": 6
+  },
+  "ride": {
+    "samples": 5408,
+    "p50": 16.7,
+    "p95": 17.6,
+    "max": 186.4,
+    "fps": 59.8,
+    "over50ms": 2
+  },
+  "levels": [
+    {
+      "id": "link",
+      "boarding": {
+        "samples": 223,
+        "p50": 16.7,
+        "p95": 17.6,
+        "max": 1001.2,
+        "fps": 45.54,
+        "over50ms": 2
+      },
+      "ride": {
+        "samples": 794,
+        "p50": 16.7,
+        "p95": 17.4,
+        "max": 152.3,
+        "fps": 59.4,
+        "over50ms": 1
+      }
+    },
+    {
+      "id": "rise",
+      "boarding": {
+        "samples": 232,
+        "p50": 16.7,
+        "p95": 17.8,
+        "max": 55.5,
+        "fps": 59.51,
+        "over50ms": 1
+      },
+      "ride": {
+        "samples": 815,
+        "p50": 16.7,
+        "p95": 17.6,
+        "max": 17.9,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "pass",
+      "boarding": {
+        "samples": 227,
+        "p50": 16.7,
+        "p95": 18.7,
+        "max": 85.1,
+        "fps": 58.49,
+        "over50ms": 1
+      },
+      "ride": {
+        "samples": 897,
+        "p50": 16.7,
+        "p95": 17.5,
+        "max": 186.4,
+        "fps": 59.33,
+        "over50ms": 1
+      }
+    },
+    {
+      "id": "narrows",
+      "boarding": {
+        "samples": 228,
+        "p50": 16.7,
+        "p95": 18.2,
+        "max": 90.9,
+        "fps": 58.48,
+        "over50ms": 1
+      },
+      "ride": {
+        "samples": 1106,
+        "p50": 16.7,
+        "p95": 17.1,
+        "max": 17.9,
+        "fps": 60,
+        "over50ms": 0
+      }
+    },
+    {
+      "id": "divide",
+      "boarding": {
+        "samples": 228,
+        "p50": 16.7,
+        "p95": 18,
+        "max": 91.9,
+        "fps": 58.47,
+        "over50ms": 1
+      },
+      "ride": {
+        "samples": 1796,
+        "p50": 16.7,
+        "p95": 17.6,
+        "max": 17.9,
+        "fps": 60,
+        "over50ms": 0
+      }
+    }
+  ]
+}

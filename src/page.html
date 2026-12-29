@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101d22">
+<title>G-FORCE · Alpine Valley</title>
+<meta name="description" content="Build a roller coaster through Alpine ridges, test it from the front seat and compete on each terrain course.">
+<style>/*CSS*/</style>
+</head>
+<body>
+<canvas id="world" tabindex="0" aria-label="Alpine Valley track editor. Select and drag the white points. Drag the background to rotate."></canvas>
+<canvas id="ink"></canvas>
+<section id="editor">
+  <header>
+    <div class="brand panel"><button id="settings" title="Menu" aria-label="Game menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 5h16M2 10h16M2 15h16"/></svg></button><strong>G-FORCE</strong><i></i><span>Alpine Valley</span></div>
+    <div class="flex headerActions">
+      <button id="budget" title="Ride analysis"></button>
+      <button id="board" class="square" title="Leaderboard" aria-label="Leaderboard"></button>
+      <button id="test" class="primary"><span class="play"></span>Test ride</button>
+    </div>
+  </header>
+  <div id="leftTools" class="panel">
+    <button id="new" class="square" title="Draw a new circuit" aria-label="Draw a new circuit"></button>
+    <button id="undo" class="square" title="Undo" aria-label="Undo"></button>
+    <button id="redo" class="square" title="Redo" aria-label="Redo"></button>
+    <button hidden id="fit" class="square" title="Reset camera" aria-label="Reset camera"></button>
+    <button hidden id="inspect" class="square" title="Ride analysis" aria-label="Ride analysis"></button>
+    <button hidden id="share" class="square" title="Share or open a layout" aria-label="Share or open a layout"></button>
+  </div>
+  <button id="challenge" class="panel"><em id="goal"></em><span id="objective"></span></button>
+  <div id="dock" class="panel"></div>
+  <button id="guidePoint" class="primary" hidden><span aria-hidden="true">+</span><b>Tap here</b></button>
+  <div id="drawing" class="panel" hidden>
+    <div class="line"><em id="drawTitle">Bridge the gap</em><b id="drawCount"></b></div>
+    <p id="drawHelp"></p><div id="routeState" role="status"></div>
+    <label class="line" for="drawHeight"><span id="heightCaption">Next height</span> <b id="nextHeight"></b></label>
+    <input id="drawHeight" type="range" min="3" max="90" value="6" aria-label="Height of next point">
+    <div class="line"><button id="cancelDraw">Cancel</button><button id="hint" aria-pressed="false">Hint</button><button id="stepBack">Undo</button><button class="primary" id="keepDraw">Connect</button></div>
+  </div>
+  <div id="toolsRight"><button id="ghost" hidden>Leader ghost</button><button id="status"></button></div>
+  <aside id="edit" hidden class="panel">
+    <div class="line"><em id="pointTitle"></em><button class="dismiss" id="hideEdit" aria-label="Close">×</button></div>
+    <div id="nodeControl"></div>
+    <div class="line"><button id="prev" aria-label="Previous node">‹</button><button id="insert">Split track</button><button id="delete">Remove</button><button id="next" aria-label="Next node">›</button></div>
+  </aside>
+</section>
+<section id="riding" hidden>
+ <header><span id="riderName" class="panel"></span><div class="flex">
+   <button id="exit">Exit ride</button>
+ </div></header>
+ <footer class="panel">
+  <button id="pause" aria-label="Pause or resume"></button>
+  <div class="flex tele"><b id="speed"></b><span id="load"></span></div>
+  <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek through ride">
+  <button id="rate">1×</button><button id="view">Front</button><button id="audio" aria-label="Toggle sound" title="Toggle sound"></button><button hidden id="hideHUD" title="Hide controls" aria-label="Hide controls"></button>
+ </footer>
+</section>
+<div id="toast" hidden role="status"></div>
+<dialog id="modal"><article id="paper"></article><button id="close" class="dismiss" aria-label="Close">×</button></dialog>
+<section id="loading"><div class="brand"><strong>G-FORCE</strong><i></i></div><p id="boot">Setting up Alpine Valley…</p></section>
+<script>/*CODE*/</script>
+</body></html>
